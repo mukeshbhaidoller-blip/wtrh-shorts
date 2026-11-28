@@ -1,0 +1,32 @@
+{
+ "title": "Why Runways Are Covered in Tiny Grooves",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lead": 0.3,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "classic",
+ "sources": [
+  "NASA technical reports on tire hydroplaning (Horne, NTRS 19690011094, 19750012279) / AOPA 'Turbine Pilot' / Pilot Institute 'The Science of Aircraft Hydroplaning' / AvWeb 'Don't Hang Ten in Your Airplane' / NTSB 'Hydroplane Basic Information': on a wet runway a wedge of water builds up under the tire and lifts it off the pavement (dynamic hydroplaning), braking and steering are lost; onset speed is about 9 x the square root of tire pressure in psi, in knots (200 psi -> about 127 knots, about 146 mph), close to airliner landing speeds",
+  "FAA AC 150/5300-13B 'Airport Design' / FAA AC 150/5320-12C 'Measurement, Construction, and Maintenance of Skid-Resistant Airport Pavement Surfaces': runways are crowned / sloped across (transverse grade about 1 to 1.5 percent) so water drains to the edges; a water film can still build up in heavy rain",
+  "FAA AC 150/5320-12C / UFGS 32 01 18.71 'Grooving of Airfield Paving' / Cardinal Grooving manual / IGGA: standard runway grooves are saw-cut across the runway, 1/4 inch deep, 1/4 inch wide, 1 1/2 inches center to center; they give the water under the tire an escape path so the tire keeps contact",
+  "NASA '40 Years of NASA Spinoff: Safety Grooving' / Space Foundation Space Technology Hall of Fame 'Safety Grooving' / Smithsonian NASM 'Grooved Pavement, Runway': safety grooving came out of NASA Langley research to stop aircraft hydroplaning on wet runways and is now used on highways, curves and bridges"
+ ],
+ "lines": [
+  {"text": "If you land a jet on a wet runway, its tires can stop touching the ground.", "caps": "If you land a jet | on a wet runway, | its tires can stop | touching the ground.", "sfx": [{"at": 1.6, "type": "whoosh", "gain": 0.3}]},
+  {"text": "A wedge of water builds up in front of each tire, and lifts it up like a water ski.", "caps": "A wedge of water | builds up | in front of each tire, | and lifts it up | like a water ski."},
+  {"text": "Now the brakes grab nothing, and the plane just keeps sliding.", "caps": "Now the brakes | grab nothing, | and the plane | just keeps sliding.", "sfx": [{"at": 1.2, "type": "slide", "gain": 0.3}]},
+  {"text": "With tires pumped to two hundred psi, this can start at about a hundred and forty-five miles an hour.", "caps": "With tires pumped | to 200 psi, | this can start | at about 145 | miles an hour."},
+  {"text": "That's right around landing speed.", "caps": "That's right around | landing speed."},
+  {"text": "So first, runways aren't flat. They have a gentle hump down the middle,", "caps": "So first, | runways aren't flat. | They have a gentle hump | down the middle,"},
+  {"text": "so rain runs off to the sides.", "caps": "so rain runs off | to the sides."},
+  {"text": "But in a heavy downpour, a sheet of water still sits on top.", "caps": "But in a | heavy downpour, | a sheet of water | still sits on top."},
+  {"text": "So, crews saw thousands of thin grooves straight across the runway.", "caps": "So, crews saw | thousands of thin grooves | straight across | the runway.", "sfx": [{"at": 0.6, "type": "zip", "gain": 0.25}]},
+  {"text": "Each one is a quarter inch deep and a quarter inch wide, an inch and a half apart.", "caps": "Each one is | 1/4 inch deep | and 1/4 inch wide, | 1.5 inches apart.", "sfx": [{"at": 0.9, "type": "pop", "gain": 0.25}, {"at": 2.3, "type": "pop", "gain": 0.25}, {"at": 3.6, "type": "pop", "gain": 0.25}]},
+  {"text": "Now the water under the tire has somewhere to go.", "caps": "Now the water | under the tire | has somewhere to go."},
+  {"text": "It squirts out through the grooves, and the rubber grips the runway again.", "caps": "It squirts out | through the grooves, | and the rubber grips | the runway again.", "sfx": [{"at": 0.3, "type": "whoosh", "gain": 0.25}]},
+  {"text": "You see, water isn't the real problem. Water with nowhere to escape is.", "caps": "You see, | water isn't | the real problem. | Water with nowhere | to escape is."},
+  {"text": "That's why the grooves NASA tested for runways are now cut into highways and bridges too.", "caps": "That's why the grooves | NASA tested for runways | are now cut into | highways and bridges too."}
+ ]
+}
