@@ -1,0 +1,33 @@
+{
+ "title": "A 2x4 Isn't Two Inches by Four Inches",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "lead": 0.3,
+ "outro": 0.9,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "classic",
+ "sources": [
+  "Popular Science 'Two-by-fours are not actually 2-by-4, here's why' / Lowe's 'Nominal vs. Actual Lumber Sizes' / SPIB (Southern Pine Inspection Bureau) blog 'Nominal vs actual lumber sizes' / Harvard Design Magazine 'Nominal Versus Actual: A History of the 2x4' / American Softwood Lumber Standard PS 20: a 2x4 is named for its rough-sawn size; it shrinks as it dries and is planed (surfaced) smooth, so the finished dry board is 1 1/2 x 3 1/2 inches",
+  "JLC 'Field Guide: Wall Framing' / Fine Homebuilding 'Anatomy of a Load-Bearing Wood-Framed Wall' / IRC R602.3 (jaspector 'Wood stud wall framing basics', Seattle Residential Code ch. 6): studs are typically 16 inches on center (24 in also allowed), a single bottom plate and a double top plate tie the studs into a wall",
+  "APA 'Wall Bracing' / JLC 'Shear Walls, The Basics' / JLC 'Field Guide: Sheathing and Shear Panel': a bare stud frame racks (folds into a parallelogram) under sideways wind load; nailed structural sheathing (plywood/OSB) panels cannot change shape, so they brace the wall against racking",
+  "Fine Homebuilding 'Anatomy of a Load-Bearing Wood-Framed Wall' / Family Handyman 'How to Frame a Window, Build Window Headers' / JLC 'Framing Rough Openings': over a window opening the studs are cut, so a header beam spans the opening and carries the load to jack (trimmer) studs at each side, next to full-height king studs",
+  "JLC 'Building and Raising Exterior Walls' / Fine Homebuilding 'Raising Finished Walls' / Wikipedia 'Framing (construction)': in platform framing, walls are assembled flat on the floor deck and then tilted up into place by the crew"
+ ],
+ "lines": [
+  {"text": "A two-by-four isn't two inches by four inches.", "caps": "A 2x4 isn't | 2 inches | by 4 inches."},
+  {"text": "And your house is held up by hundreds of them.", "caps": "And your house | is held up | by hundreds of them."},
+  {"text": "If you stand one skinny stick up and put weight on it, it just bends.", "caps": "If you stand | one skinny stick up | and put weight on it, | it just bends.", "sfx": [{"at": 2.2, "type": "thud", "gain": 0.35}]},
+  {"text": "So, builders nail lots of them side by side, sixteen inches apart.", "caps": "So, builders nail | lots of them side by side, | 16 inches apart.", "sfx": [{"at": 0.8, "type": "tock", "gain": 0.3}, {"at": 1.4, "type": "tock", "gain": 0.3}, {"at": 2.0, "type": "tock", "gain": 0.3}]},
+  {"text": "One board along the bottom and two along the top tie them into a wall.", "caps": "One board along the bottom | and two along the top | tie them into a wall.", "sfx": [{"at": 1.6, "type": "slam", "gain": 0.3}]},
+  {"text": "But push the top of that wall sideways, and the whole frame folds over.", "caps": "But push the top | of that wall sideways, | and the whole frame | folds over.", "sfx": [{"at": 1.8, "type": "whoosh", "gain": 0.25}]},
+  {"text": "So, big sheets of plywood get nailed on, and a sheet can't change shape.", "caps": "So, big sheets of plywood | get nailed on, | and a sheet | can't change shape.", "sfx": [{"at": 0.6, "type": "slam", "gain": 0.3}]},
+  {"text": "Now the wall can't lean, even in a strong wind.", "caps": "Now the wall | can't lean, | even in a strong wind.", "sfx": [{"at": 0.3, "type": "whoosh", "gain": 0.25}]},
+  {"text": "But cut a hole for a window, and the studs above it have nothing to stand on.", "caps": "But cut a hole | for a window, | and the studs above it | have nothing to stand on."},
+  {"text": "So, a thick beam called a header bridges the hole, with short studs holding up each end.", "caps": "So, a thick beam | called a header | bridges the hole, | with short studs | holding up each end.", "sfx": [{"at": 1.0, "type": "thud", "gain": 0.35}]},
+  {"text": "And the two-by-four? It starts out about two by four when it's sawn.", "caps": "And the 2x4? | It starts out | about 2 by 4 | when it's sawn."},
+  {"text": "Then it dries, shrinks, and gets planed smooth, to one and a half by three and a half inches.", "caps": "Then it dries, shrinks, | and gets planed smooth, | to 1.5 by 3.5 inches.", "sfx": [{"at": 1.4, "type": "zip", "gain": 0.25}]},
+  {"text": "You see, no single stick is strong. The strength is in how they're locked together.", "caps": "You see, | no single stick is strong. | The strength is in | how they're locked together."},
+  {"text": "That's why a crew can build a whole wall flat on the floor, and just lift it up.", "caps": "That's why a crew | can build a whole wall | flat on the floor, | and just lift it up."}
+ ]
+}
