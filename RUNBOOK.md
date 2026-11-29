@@ -76,11 +76,14 @@ Older lines marked `NOT UPLOADED` with a `pending/*.json`: same idea (their MP4 
 - Log new lines with the IST slot, e.g. `- 2026-11-27 01:00 IST · <title> · ...`.
 - meta.json `date`/`time` are exactly this IST slot (e.g. "27 Nov 2026", "01:00"); Studio's time zone is IST.
 
-## 1c. Style A/B test (2026-11-23, until the owner decides)
-Read `reference/experiments.md`. If a row has an empty `job`, this video IS that test: follow its settings (script
-shape, script.json `style`/`music`/`hud`, `*keywords`, meta `telegram_caption`) and fill in the row. Styles are drawn by
-`build_job.py` (`cues` and `job` read script.json `style`); check the caption PNGs in the job's `caps\` folder before
-committing (mid = yellow keyword in the middle, pops = p*.png big labels, hud = h*.png checklist states).
+## 1c. House style (owner chose TEST 1 on 2026-11-29 — use it for EVERY video)
+- **Script shape:** a "you" problem → fix chain: "If you… / But… / So you… / But then… / So you…" — a new problem every
+  5-8 s, each fix adds something visible on screen; end with "…and you've built <thing>." (or the real-world name of it).
+  Strong hook in the first line as always.
+- **Captions:** script.json `"style": "mid"` (this is now also the default in build_job.py): 1-3 words in the MIDDLE of
+  the screen, and every caption chunk has exactly ONE `*keyword`, which turns yellow. Check the caps PNGs before committing.
+- Keep the normal music bed and SFX; no keyword pops, no HUD (tests 2-4 were not chosen).
+- The A/B test is finished; `reference/experiments.md` is history only.
 
 ## 1d. Voice (owner, 2026-11-29)
 Keep the normal Kokoro voice (`am_michael`) for every video. The owner's friend's cloned voice (Chatterbox on the PC,

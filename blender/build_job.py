@@ -34,7 +34,7 @@ def cues(proj):
             e = {'t': round(ln['start'] + float(c.get('at', 0)), 3), 'type': c['type'], 'gain': c.get('gain', 0.45)}
             if 'dur' in c: e['dur'] = c['dur']
             out.append(e)
-    st = S.get('style', 'classic')
+    st = S.get('style', 'mid')
     if st in ('pops', 'nomusic'):
         W = json.load(open(f'{proj}/data/words.json'))
         for c in caption_list(S, L, W):
@@ -155,7 +155,7 @@ def job(proj, shots, name, out, samples, meta_path=None):
         json.dump(m, open(f'{out}/meta.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     shutil.copy(f'{HERE}/kit.py', f'{out}/kit.py'); shutil.copy(f'{HERE}/character.py', f'{out}/character.py'); shutil.copy(shots, f'{out}/shots.py')
     shutil.copy(f'{proj}/data/lines.json', f'{out}/timing.json'); shutil.copy(f'{proj}/data/mix.wav', f'{out}/mix.wav')
-    style = S.get('style', 'classic'); print('style:', style)
+    style = S.get('style', 'mid'); print('style:', style)
     if style == 'nomusic':   # loud voice + SFX mix like the references (about -15 LUFS)
         import subprocess
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{proj}/data/mix.wav', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ar', '48000', f'{out}/mix.wav'], check=True)
