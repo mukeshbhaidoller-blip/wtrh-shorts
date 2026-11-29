@@ -82,6 +82,11 @@ shape, script.json `style`/`music`/`hud`, `*keywords`, meta `telegram_caption`) 
 `build_job.py` (`cues` and `job` read script.json `style`); check the caption PNGs in the job's `caps\` folder before
 committing (mid = yellow keyword in the middle, pops = p*.png big labels, hud = h*.png checklist states).
 
+## 1d. Voice (owner, 2026-11-29)
+Keep the normal Kokoro voice (`am_michael`) for every video. The owner's friend's cloned voice (Chatterbox on the PC,
+`E:\VoiceClone\Chatterbox-TTS-Server`, reference `dost_voice.wav`, API http://127.0.0.1:8004/tts) was sent to him as a
+TEST only (jet-engine, 29 Nov). Switch to it ONLY after the owner says so in chat — then this section will be updated.
+
 ## 2. Pick the topic ("how machines and big things work", realistic 3D)
 
 The owner approved the realistic Blender road-lines Short (`reference/road-lines-blender/`). Make more like it.
