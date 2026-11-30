@@ -159,6 +159,7 @@ def job(proj, shots, name, out, samples, meta_path=None):
     if style == 'nomusic':   # loud voice + SFX mix like the references (about -15 LUFS)
         import subprocess
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{proj}/data/mix.wav', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ar', '48000', f'{out}/mix.wav'], check=True)
+    END = min(L['duration'], max(w['e'] for w in W) + 0.5); print('video ends at', round(END, 2), 's (last word + 0.5)')
     caps = caption_list(S, L, W); draw_caps(caps, f'{out}/caps', style)
     layers = [(f'caps\\c{k:02d}.png', c['s'], c['e']) for k, c in enumerate(caps)]
     if style == 'pops':
@@ -178,7 +179,7 @@ set "FF={FFMPEG}"
 echo === BLENDER START %DATE% %TIME% === > "job-log.txt"
 "%BL%" -b -P kit.py -- --proj "%~dp0." --assets "{ASSETS}" --samples {samples} 2>&1 | findstr /C:"=== " /C:"GPU device" /C:"Error" /C:"Traceback" /C:"line " >> "job-log.txt"
 echo === BLENDER END %TIME% === >> "job-log.txt"
-"%FF%" -v error -y -framerate 24 -i "frames\\%%05d.jpg" -i "mix.wav" {ins} -filter_complex "{';'.join(filt)}" -map "[vout]" -map 1:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -shortest -movflags +faststart "final.mp4" >> "job-log.txt" 2>&1
+"%FF%" -v error -y -framerate 24 -i "frames\\%%05d.jpg" -i "mix.wav" {ins} -filter_complex "{';'.join(filt)}" -map "[vout]" -map 1:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -t {END:.2f} -movflags +faststart "final.mp4" >> "job-log.txt" 2>&1
 "%FF%" -v error -y -i "final.mp4" -c:v libx264 -crf 23 -maxrate 5M -bufsize 10M -preset medium -c:a aac -b:a 160k -movflags +faststart "share.mp4" >> "job-log.txt" 2>&1
 if exist share.mp4 (echo RENDER_OK > result.txt) else (echo RENDER_FAILED > result.txt)
 rem keep the D: drive clean: drop this job's frames once the video exists, and job folders older than 10 days

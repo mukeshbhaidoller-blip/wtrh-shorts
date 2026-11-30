@@ -95,6 +95,8 @@ The voice must run almost without a break from start to end: never a silence lon
 (viewers skip). Write enough words to fill each shot (~2.7 words per second); for videos the owner makes in Gemini, place
 the lines back to back (each line starts at its scene or 0.15 s after the previous one, whichever is later) and check with
 `ffmpeg -af silencedetect=n=-35dB:d=0.8` that there is no gap except the last second.
+**No useless tail:** the video ends 0.5 s after the last spoken word (build_job.py cuts `final.mp4` there with `-t`);
+for Gemini videos cut the same way when muxing. Viewers leaving in a dead ending hurts average view duration.
 
 ## 2. Pick the topic ("how machines and big things work", realistic 3D)
 
