@@ -40,3 +40,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-01 09:00 IST · HINDI · ट्रेन में स्टीयरिंग नहीं होता, फिर मुड़ती कैसे है? · 3ar29fgrjQA
 - 2026-12-06 01:00 IST · Why Every Manhole Cover Is Round 🤯 · Zl_--D7Qf2g
 - 2026-12-01 15:30 IST · HINDI · मैनहोल का ढक्कन हमेशा गोल क्यों होता है? · xCLnWhkqnOU
+- 2026-12-02 09:00 IST · HINDI · रबर सफ़ेद होता है, फिर टायर काले क्यों? · aHdCh6nLHYE
+- 2026-12-06 19:00 IST · Rubber Is White. So Why Are Tires Black? · BLOCKED daily upload limit (30 Nov) — retry
