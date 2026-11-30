@@ -90,6 +90,12 @@ Keep the normal Kokoro voice (`am_michael`) for every video. The owner's friend'
 `E:\VoiceClone\Chatterbox-TTS-Server`, reference `dost_voice.wav`, API http://127.0.0.1:8004/tts) was sent to him as a
 TEST only (jet-engine, 29 Nov). The owner listened and DECIDED (29 Nov): do NOT use the friend's voice — always Kokoro.
 
+## 1e. No silent gaps (owner, 2026-11-30)
+The voice must run almost without a break from start to end: never a silence longer than ~0.6 s inside the video
+(viewers skip). Write enough words to fill each shot (~2.7 words per second); for videos the owner makes in Gemini, place
+the lines back to back (each line starts at its scene or 0.15 s after the previous one, whichever is later) and check with
+`ffmpeg -af silencedetect=n=-35dB:d=0.8` that there is no gap except the last second.
+
 ## 2. Pick the topic ("how machines and big things work", realistic 3D)
 
 The owner approved the realistic Blender road-lines Short (`reference/road-lines-blender/`). Make more like it.
