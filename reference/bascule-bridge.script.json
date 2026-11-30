@@ -1,0 +1,106 @@
+{
+ "title": "This Bridge Splits in Half So Ships Can Pass",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "mid",
+ "sources": [
+  "Wikipedia 'Bascule bridge' / Multnomah County Bridges 'Bascule Bridges' + 'Chicago-type Bascule Bridge' / Britannica 'Movable bridge': a bascule bridge is a movable bridge whose span (leaf) pivots up; a counterweight on the short end balances the leaf so only a relatively small motor is needed to raise it",
+  "Multnomah County 'Chicago-type Bascule Bridge' / Chicago Public Library 'Technology That Changed Chicago: The Trunnion Bascule Bridge' / Medium 'Seesaws for giants: Chasing Chicago's movable bridges': in the Chicago type each leaf turns on a fixed trunnion (a large axle/shaft) and the counterweight swings down into a pit below the street",
+  "ASCE 'Cortland Street Drawbridge' (Historic Civil Engineering Landmark) / Wikipedia 'Cortland Street Drawbridge' / Chicago Landmarks: the Cortland Street bridge (1902) was the first trunnion bascule bridge of the Chicago type in the United States",
+  "FOX 32 Chicago 'Chicago has most movable bridges of any city in the world' / Chicago Architecture Center 'Chicago's Movable Bridges' / Encyclopedia of Chicago 'Bridges': Chicago has more movable bridges than any other city in the world",
+  "Dictionary.com / Wiktionary 'bascule' / Wolfram Demonstrations 'Bascule (Seesaw) Bridge': bascule is French for seesaw (balance)",
+  "CBS Chicago / FOX 32 / Chicago Sun-Times 'Fall bridge lifts along Chicago River begin' / Waterway Guide 'Synchronizing Chicago's 27 Lift Bridges': the bridges are lifted in spring and fall so sailboats can travel between Lake Michigan and their winter storage yards"
+ ],
+ "lines": [
+  {
+   "text": "If you build a bridge low over a river, every tall boat in town gets stuck.",
+   "caps": "If you build a *bridge | *low over a river, | every *tall boat | in *town | gets *stuck.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "text": "So you build it high? Now the ramps swallow whole city blocks.",
+   "caps": "So you build it *high? | Now the *ramps | swallow whole city *blocks."
+  },
+  {
+   "text": "So you cut the road in half, and let each half tilt up into the sky.",
+   "caps": "So you *cut the road | in *half, | and let each *half | *tilt up | into the *sky.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "type": "whoosh",
+     "gain": 0.25
+    }
+   ]
+  },
+  {
+   "text": "But each half is a giant slab of steel, it would take monster engines to lift.",
+   "caps": "But each *half | is a giant *slab | of *steel, | it would take *monster | *engines to lift."
+  },
+  {
+   "text": "So you hang a heavy counterweight on the short end, in a pit under the street.",
+   "caps": "So you hang a *heavy | *counterweight | on the *short end, | in a *pit | under the *street.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "thud",
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "text": "Now it balances like a seesaw, and a fairly small motor can tip it up.",
+   "caps": "Now it *balances | like a *seesaw, | and a fairly *small | *motor | can *tip it up."
+  },
+  {
+   "text": "Quick guess, how long does one lift take? Comment below.",
+   "caps": "*Quick guess, | how *long | does one *lift take? | *Comment below 👇",
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "pop",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "But a seesaw needs a pivot, so each half turns on a giant steel axle, the trunnion.",
+   "caps": "But a *seesaw | needs a *pivot, | so each half *turns | on a giant steel *axle, | the *trunnion."
+  },
+  {
+   "text": "When both halves come down, steel locks at the tips join them into one road.",
+   "caps": "When both *halves | come *down, | steel *locks | at the *tips | *join them | into one *road.",
+   "sfx": [
+    {
+     "at": 1.8,
+     "type": "slam",
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "text": "Chicago built its first one in nineteen oh two, and now has more movable bridges than any city on Earth.",
+   "caps": "*Chicago | built its *first one | in *1902, | and now has *more | movable *bridges | than any *city | on *Earth."
+  },
+  {
+   "text": "Bascule is French for seesaw, and you've just built a bascule bridge.",
+   "caps": "*Bascule | is French for *seesaw, | and you've just *built | a bascule *bridge.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "thud",
+     "gain": 0.3
+    }
+   ]
+  }
+ ]
+}
