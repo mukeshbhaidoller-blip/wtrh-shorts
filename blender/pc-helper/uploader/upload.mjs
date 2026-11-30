@@ -8,6 +8,7 @@
 import { chromium } from 'playwright-core';
 import fs from 'node:fs';
 import path from 'node:path';
+import { ensureChannel } from './chan.mjs';
 import { execFileSync, spawn } from 'node:child_process';
 
 const metaPath = process.argv[2];
@@ -36,10 +37,9 @@ async function main() {
   const snap = async (name) => { try { await page.screenshot({ path: path.join(shots, `${String(++n).padStart(2, '0')}-${name}.png`) }); } catch {} };
   try {
     say('open studio');
-    await page.goto(`https://studio.youtube.com/channel/${CH}/videos/upload?d=ud`, { waitUntil: 'domcontentloaded', timeout: 90000 });
-    await sleep(6000); await snap('open');
+    const chan = await ensureChannel(page, CH, `https://studio.youtube.com/channel/${CH}/videos/upload?d=ud`, say);
+    await snap('open');
     if (/accounts\.google\.com/.test(page.url())) throw new Error('NOT_LOGGED_IN: run D:\\Ai Video Edit\\_claude\\uploader\\login.bat once');
-    const chan = await page.evaluate(() => (window.ytcfg && ytcfg.get && ytcfg.get('CHANNEL_ID')) || '');
     say('channel ' + chan);
     if (chan !== CH) throw new Error('WRONG_CHANNEL ' + chan);
 

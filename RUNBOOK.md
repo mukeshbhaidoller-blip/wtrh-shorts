@@ -234,3 +234,10 @@ is allowed; file via `ytcp-uploads-file-picker input[type=file]` + fetched raw U
 
 End with a short message in Hindi written in Roman letters: the title, the planned publish time (IST), that the PC will upload it and send it on Telegram by itself after the render (~25-50 min), what 1a found about
 earlier videos, and anything that went wrong.
+
+## 1g. Hindi channel "Sach Mein Aisa Hua" (owner asked 30 Nov 2026)
+- Channel UCQZQ_emoEJPQup9ZBSociBA (@SachMeinAisaHua), same Google account (a72644397) as WTRH; logo + banner set 30 Nov.
+- Every English Short also gets a Hindi version: Kokoro hm_omega Hindi voice-over (Devanagari text, lang='hi'), captions stay English (owner said no Hindi captions needed). Same rules: no gaps, cut 0.5 s after last word, 20% SFX, open comment question after halfway, never answered.
+- Hindi slots: 09:00 and 15:30 IST only, after the newest one scheduled. meta.json "channel": "UCQZQ_emoEJPQup9ZBSociBA".
+- Uploader switches channel itself (uploader/chan.mjs, channel_switcher). Never upload to any other channel.
+- First: black box Hindi, OFl8AlKJ3Y8, 30 Nov 15:30 IST.
