@@ -113,7 +113,12 @@ async function main() {
     });
     const id = (link.match(/(?:shorts\/|youtu\.be\/)([\w-]{6,})/) || [])[1] || '';
     const body = await page.evaluate(() => document.body.innerText);
-    const ok = /Video scheduled|will be set to public on|scheduled/i.test(body) && !!id;
+    let ok = /Video scheduled|will be set to public on|scheduled/i.test(body) && !!id;
+    if (!ok && id) {   // Studio sometimes shows only a "Video processing" box: check the video's own page instead
+      await page.goto(`https://studio.youtube.com/video/${id}/edit`, { waitUntil: 'domcontentloaded' }); await sleep(9000);
+      const t2 = await page.evaluate(() => document.body.innerText); await snap('verify');
+      ok = /Visibility\s*Scheduled|\bScheduled\b/.test(t2); say('verify page scheduled=' + ok);
+    }
     say('result ' + ok + ' ' + link);
     if (!ok) throw new Error('NOT_CONFIRMED ' + link);
 
