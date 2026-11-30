@@ -36,3 +36,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-04 19:00 IST · Your Airbag Fills Faster Than You Can Blink 🚗 · https://youtube.com/shorts/HVuXjuaTnY0 (owner's Gemini video + Claude voice) · airbag: sensor, charge, inflate ~1/20 s, vents
 - 2026-12-05 01:00 IST · The Black Box Isn't Actually Black ✈️ · muLe44XKYEI 2026-12-05-0100-black-box (owner's Gemini video + Claude voice, first mid-video comment question) · flight recorder: orange, 3400 G, 1100 C 1 h, 90-day pinger
 - 2026-11-30 15:30 IST · HINDI (Sach Mein Aisa Hua) · ब्लैक बॉक्स असल में काला नहीं होता! · OFl8AlKJ3Y8
+- 2026-12-05 19:00 IST · Trains Have No Steering Wheel. So How Do They Turn? 🚆 · ej2-n9qBtCg · coned wheels (Wikipedia wheelset, Practical Engineering, Trains.com)
+- 2026-12-01 09:00 IST · HINDI · ट्रेन में स्टीयरिंग नहीं होता, फिर मुड़ती कैसे है? · 3ar29fgrjQA
