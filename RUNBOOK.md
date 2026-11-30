@@ -98,6 +98,14 @@ the lines back to back (each line starts at its scene or 0.15 s after the previo
 **No useless tail:** the video ends 0.5 s after the last spoken word (build_job.py cuts `final.mp4` there with `-t`);
 for Gemini videos cut the same way when muxing. Viewers leaving in a dead ending hurts average view duration.
 
+## 1f. Comment question in the middle (owner, 2026-11-30)
+Every script gets ONE short question to the viewer (2-3 s, max ~10 words) placed just after the halfway point (50-60% of
+the video), e.g. "Quick guess — how fast do you think it fills? Comment below." Rules:
+- It must be a real guess/opinion question about THIS topic whose answer comes LATER in the video (so people stay to
+  check their guess) — never "like and subscribe", never bait like "comment or…".
+- Its caption chunk is the question itself with the key word yellow, e.g. `HOW *FAST*? | COMMENT 👇`.
+- Keep the no-gap rule: the question is part of the flowing voice-over.
+
 ## 2. Pick the topic ("how machines and big things work", realistic 3D)
 
 The owner approved the realistic Blender road-lines Short (`reference/road-lines-blender/`). Make more like it.
