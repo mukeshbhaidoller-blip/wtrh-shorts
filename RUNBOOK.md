@@ -101,8 +101,9 @@ for Gemini videos cut the same way when muxing. Viewers leaving in a dead ending
 ## 1f. Comment question in the middle (owner, 2026-11-30)
 Every script gets ONE short question to the viewer (2-3 s, max ~10 words) placed just after the halfway point (50-60% of
 the video), e.g. "Quick guess — how fast do you think it fills? Comment below." Rules:
-- It must be a real guess/opinion question about THIS topic whose answer comes LATER in the video (so people stay to
-  check their guess) — never "like and subscribe", never bait like "comment or…".
+- It must be a real guess/opinion question about THIS topic that the video does NOT answer (owner, 2026-11-30: "answer
+  comment par chhod do" — he pins the best comment himself). Never say or show the answer afterwards, and never ask
+  something the next shots obviously reveal. Never "like and subscribe", never bait like "comment or…".
 - Its caption chunk is the question itself with the key word yellow, e.g. `HOW *FAST*? | COMMENT 👇`.
 - Keep the no-gap rule: the question is part of the flowing voice-over.
 
