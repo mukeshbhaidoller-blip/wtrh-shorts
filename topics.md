@@ -38,3 +38,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-11-30 15:30 IST · HINDI (Sach Mein Aisa Hua) · ब्लैक बॉक्स असल में काला नहीं होता! · OFl8AlKJ3Y8
 - 2026-12-05 19:00 IST · Trains Have No Steering Wheel. So How Do They Turn? 🚆 · ej2-n9qBtCg · coned wheels (Wikipedia wheelset, Practical Engineering, Trains.com)
 - 2026-12-01 09:00 IST · HINDI · ट्रेन में स्टीयरिंग नहीं होता, फिर मुड़ती कैसे है? · 3ar29fgrjQA
+- 2026-12-06 01:00 IST · Why Every Manhole Cover Is Round 🤯 · Zl_--D7Qf2g
+- 2026-12-01 15:30 IST · HINDI · मैनहोल का ढक्कन हमेशा गोल क्यों होता है? · xCLnWhkqnOU
