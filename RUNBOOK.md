@@ -257,3 +257,4 @@ Every nightly English Short gets a Hindi twin for "Sach Mein Aisa Hua" (UCQZQ_em
    `if exist final.mp4 copy /y final.mp4 "..\<hi job folder>\src.mp4" >nul & echo ok > "..\<hi job folder>\ready.txt"`
    so the Hindi job starts only after the English upload has finished (one Chrome at a time).
 5. Log the Hindi one in topics.md as PENDING-PC too, and mention it in the report.
+6. Owner (1 Dec 2026): Hindi twins upload by themselves exactly like English — do NOT ask him first.
