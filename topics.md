@@ -43,3 +43,4 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-01 15:30 IST · HINDI · मैनहोल का ढक्कन हमेशा गोल क्यों होता है? · xCLnWhkqnOU
 - 2026-12-02 09:00 IST · HINDI · रबर सफ़ेद होता है, फिर टायर काले क्यों? · aHdCh6nLHYE
 - 2026-12-06 19:00 IST · Rubber Is White. So Why Are Tires Black? · BLOCKED daily upload limit (30 Nov) — retry
+- 2026-12-02 15:30 IST · HINDI · आपकी कार के पहिये चुपके से अलग-अलग रफ़्तार से घूमते हैं! · fBNTj1sdzLc
