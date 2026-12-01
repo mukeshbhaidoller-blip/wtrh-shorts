@@ -44,3 +44,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-02 09:00 IST · HINDI · रबर सफ़ेद होता है, फिर टायर काले क्यों? · aHdCh6nLHYE
 - 2026-12-06 19:00 IST · Rubber Is White. So Why Are Tires Black? · BLOCKED daily upload limit (30 Nov) — retry
 - 2026-12-02 15:30 IST · HINDI · आपकी कार के पहिये चुपके से अलग-अलग रफ़्तार से घूमते हैं! · fBNTj1sdzLc
+- 2026-12-08 01:00 IST · The Tiny Hole in Your Pen Cap Has a Big Job · PesNUMifKUQ
+- 2026-12-03 09:00 IST · HINDI · पेन के ढक्कन में ये छोटा छेद क्यों होता है? · 98AVR4Xa-JI
