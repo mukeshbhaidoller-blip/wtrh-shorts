@@ -241,3 +241,19 @@ earlier videos, and anything that went wrong.
 - Hindi slots: 09:00 and 15:30 IST only, after the newest one scheduled. meta.json "channel": "UCQZQ_emoEJPQup9ZBSociBA".
 - Uploader switches channel itself (uploader/chan.mjs, channel_switcher). Never upload to any other channel.
 - First: black box Hindi, OFl8AlKJ3Y8, 30 Nov 15:30 IST.
+
+## 1h. Nightly runs ALSO make the Hindi version (owner asked 1 Dec 2026)
+Every nightly English Short gets a Hindi twin for "Sach Mein Aisa Hua" (UCQZQ_emoEJPQup9ZBSociBA). Same video picture (English captions stay), Hindi voice only.
+1. After writing the English timing.json, translate every line to natural spoken Hindi (Devanagari), same meaning, the comment question kept and still NOT answered.
+2. Voice: Kokoro `hm_omega`, `lang='hi'`, one wav per line. Fit each line into its English slot (next English start - this start - 0.12 s): start at speed 1.05 and raise in 0.05 steps (max 1.45) until it fits; if a fitted line leaves > 0.6 s silence, try speeds between to fill it. Place each Hindi line at its English start (or prev end + 0.2 s if later). Light whooshes + pop at the question, SFX at 20% (x0.044), `loudnorm=I=-15:TP=-1.5:LRA=11`, 48 kHz. Check `silencedetect=n=-35dB:d=0.6` shows no gap. END = last word + 0.5 s.
+3. PC job folder `jobs/<YYYY-MM-DD>-<0900|1530>-hi-<slug>` (Hindi slots 09:00 / 15:30 IST only, after the newest Hindi one in topics.md / jobs/_uploaded): mix.wav, meta.json (Hindi title/description/tags in Devanagari, `"channel": "UCQZQ_emoEJPQup9ZBSociBA"`, video=<hi job>\final.mp4, telegram_file=<hi job>\share.mp4), and job.bat:
+   ```
+   "%FF%" -v error -y -i src.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t <END> -movflags +faststart final.mp4
+   "%FF%" -v error -y -i final.mp4 -c:v libx264 -crf 23 -maxrate 5M -bufsize 10M -preset veryfast -c:a aac -b:a 160k -movflags +faststart share.mp4
+   then the same QA + upload.mjs lines as the English job
+   ```
+   Do NOT put ready.txt in the Hindi folder.
+4. In the ENGLISH job.bat, add as the very LAST line (after its upload line):
+   `if exist final.mp4 copy /y final.mp4 "..\<hi job folder>\src.mp4" >nul & echo ok > "..\<hi job folder>\ready.txt"`
+   so the Hindi job starts only after the English upload has finished (one Chrome at a time).
+5. Log the Hindi one in topics.md as PENDING-PC too, and mention it in the report.
