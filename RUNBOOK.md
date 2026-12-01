@@ -258,3 +258,11 @@ Every nightly English Short gets a Hindi twin for "Sach Mein Aisa Hua" (UCQZQ_em
    so the Hindi job starts only after the English upload has finished (one Chrome at a time).
 5. Log the Hindi one in topics.md as PENDING-PC too, and mention it in the report.
 6. Owner (1 Dec 2026): Hindi twins upload by themselves exactly like English — do NOT ask him first.
+
+## 1i. Use the channels' real analytics (owner asked 1 Dec 2026)
+- `uploader/analytics.mjs` (installed at D:\Ai Video Edit\_claude\uploader) opens YouTube Studio for BOTH channels and writes `D:\Ai Video Edit\_claude\analytics\latest.json` (+ dated copy): per Short views, comments, "Stayed to watch" %, likes, subs, watch time, plus channel overview/audience text. Takes ~10 min.
+- Nightly run #1 (01:07): FIRST commit a job `jobs/<YYYY-MM-DD>-analytics/` with job.bat
+  `cd /d "D:\Ai Video Edit\_claude\uploader"` + `node analytics.mjs "D:\Ai Video Edit\_claude\analytics" 25 > "%~dp0analytics-log.txt" 2>&1`, then ready.txt. Then make the video as usual.
+- Both nightly runs: stage `D:\Ai Video Edit\_claude\analytics\latest.json` and run `python3 blender/analyze.py <staged latest.json>`. Use it to choose the topic: favour the kind of topic with the most views AND highest stayed-to-watch % (Dec 1: everyday things people walk past — rail ballast, roof, sink trap, sidewalk joints, tunnel machine; and planes). Avoid kinds that scored lowest. If stayed% < 50 on recent ones, make the first 2 seconds/hook stronger.
+- Hindi (Dec 1): avg watch only ~9 s of 35 s and black box 11% stayed → Hindi hooks must be very short and punchy in the first line; keep lines short.
+- Put 2-3 lines of what the data said in the nightly report.
