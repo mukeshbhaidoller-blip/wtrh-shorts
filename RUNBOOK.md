@@ -67,9 +67,10 @@ Older lines marked `NOT UPLOADED` with a `pending/*.json`: same idea (their MP4 
 
 ## 1b. Pick the publish slot (videos are made ONE DAY AHEAD and scheduled on YouTube)
 
-- TWO videos per day. **Owner's publish times (2026-11-22): 19:00 (7 PM) and 01:00 (1 AM) India time (Asia/Kolkata, IST)**,
-  every day. (While the US is on EST: 19:00 IST = 08:30 ET, 01:00 IST = 14:30 ET the day before.)
-- **Only ever 19:00 or 01:00 IST.** Take the FIRST of these slots that comes AFTER the newest scheduled video in
+- TWO videos per day. **Owner's publish times CHANGED 2026-12-02 (for a US audience): 05:30 and 23:30 India time (IST)**,
+  every day. (EST: 05:30 IST = 19:00 ET the evening before, 23:30 IST = 13:00 ET.) The old 19:00/01:00 slots are used
+  only by videos already scheduled up to 8 Dec 2026 01:00 IST; the first new slot is 8 Dec 2026 05:30 IST.
+- **Only ever 05:30 or 23:30 IST** (Hindi channel keeps 09:00/15:30). Take the FIRST of these slots that comes AFTER the newest scheduled video in
   `topics.md` (the latest IST slot written there, including the "STUDIO BASELINE" line) and is at least 20 h after now.
   Never fill an earlier gap: on 2026-11-23 the owner re-timed every pending video by hand in Studio, so old lines
   (especially the ET ones) no longer show the real times.
@@ -186,7 +187,7 @@ and the kit `blender/kit.py` (helpers: `new_scene`, `world_hdri`, `sun`, `light`
    `{"title": "...", "description": "...", "tags": [...], "date": "<D Mon YYYY in IST, e.g. 25 Nov 2026>", "time": "<HH:MM IST, 15-min step>", "telegram_caption": "<title>\nYouTube par publish: <IST> IST (<ET> ET)"}`
    (title ≤ 60 chars, curiosity hook, max 1 emoji; description = 2-3 sentence teaser, Sources line, subscribe line with
    @WaitThatReallyHappenedUS, then `#shorts` + 4-6 hashtags; 8-12 tags; `date`/`time` = the IST slot from 1b, e.g. "27 Nov 2026"
-   + "19:00" or "01:00"). Then
+   + "05:30" or "23:30"). Then
    `python3 blender/build_job.py job --proj <proj> --shots <proj>/shots.py --name <job> --out /mnt/user-data/outputs/jobs/<job> --meta <proj>/meta.json`
    (job name e.g. `2026-11-23-1200-<slug>`). It prints the JSON file list: `device_commit_files` it (≤ 40 files per call is
    fine), check sizes with `device_list_dir`, then commit `ready.txt` LAST (any small file). Staged files must live under
