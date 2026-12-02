@@ -1,0 +1,154 @@
+{
+ "title": "Your Garage Door Weighs 200 Pounds",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.16,
+ "music": "bed",
+ "style": "mid",
+ "sources": [
+  "Today's Homeowner 'How Heavy Are Garage Doors' / Engineer Fix 'How Much Does My Garage Door Weigh?' / Metro Garage Doors weight chart: a two-car (16x7 ft) steel sectional door typically weighs roughly 150-250+ lb, about 200 lb is typical for insulated steel",
+  "GAS Hardware 'How Do Garage Door Torsion Springs Work?' / Garage Door Answers 'Torsion Spring System Overview' / Matrix Garage Doors torsion spring guide: torsion springs sit on a shaft (bar) above the door; lift cables run from cable drums on the shaft to the bottom brackets; closing the door winds the springs, opening lets them unwind and lift the door",
+  "DDM Garage Doors 'A Balanced Garage Door' / Genie 'How to Check If Your Garage Door Is Balanced': a properly balanced door takes only about 8-10 lb of force to lift by hand and stays put when stopped halfway",
+  "Sectional overhead door basics (Family Handyman 'How to Install a Garage Door'): hinged horizontal sections with rollers running in vertical tracks that curve into horizontal tracks under the ceiling; an opener's trolley pulls the door along a rail",
+  "CPSC 1993 news release 'Safety Commission Publishes Final Rules For Automatic Garage Door Openers' / 16 CFR Part 1211 (UL 325): residential garage door openers made on or after January 1, 1993 must have entrapment protection beyond contact auto-reverse, such as a photoelectric sensor (photo eye) near the floor; when the beam is broken the closing door stops and reverses"
+ ],
+ "lines": [
+  {
+   "text": "Your garage door weighs two hundred pounds. So how do you lift it with one hand?",
+   "caps": "Your garage *door | *weighs | *200 pounds. | So *how do you | *lift it | with *one hand?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "type": "whoosh",
+     "gain": 0.3
+    },
+    {
+     "at": 1.9,
+     "type": "thud",
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "text": "If you build one giant door for two cars, it's too heavy to swing open.",
+   "caps": "If you *build | one *giant door | for *two cars, | it's too *heavy | to *swing open.",
+   "sfx": [
+    {
+     "at": 2.6,
+     "type": "thud",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "So you cut it into panels on little wheels that roll up a curved track.",
+   "caps": "So you *cut it | into *panels | on little *wheels | that *roll up | a *curved track.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "type": "slide",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "But it's still two hundred pounds of steel.",
+   "caps": "But it's *still | *200 pounds | of *steel.",
+   "sfx": [
+    {
+     "at": 0.8,
+     "type": "slam",
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "text": "So you mount a fat steel spring on a bar above the door.",
+   "caps": "So you *mount | a fat *steel spring | on a *bar | *above the door.",
+   "sfx": [
+    {
+     "at": 1.2,
+     "type": "zip",
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "text": "Cables run from that bar to the bottom corners. Every time the door closes, it winds the spring tighter.",
+   "caps": "*Cables run | from that *bar | to the bottom *corners. | *Every time | the door *closes, | it *winds | the spring *tighter.",
+   "sfx": [
+    {
+     "at": 2.8,
+     "type": "slide",
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "text": "So when you lift the door, the spring unwinds and does the heavy work. It feels like about ten pounds.",
+   "caps": "So when you *lift | the spring *unwinds | and does the *heavy work. | It *feels like | about *10 pounds.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "type": "whoosh",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Quick guess, how many years does a spring like this last? Comment below.",
+   "caps": "*Quick guess, | how many *years | does a *spring last? | *Comment below!",
+   "sfx": [
+    {
+     "at": 0.2,
+     "type": "pop",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Now a small motor on the ceiling can pull it along a rail.",
+   "caps": "Now a *small motor | on the *ceiling | can *pull it | along a *rail.",
+   "sfx": [
+    {
+     "at": 1.0,
+     "type": "zip",
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "text": "But a closing door can't see a kid's bike underneath.",
+   "caps": "But a *closing door | can't *see | a kid's *bike | *underneath.",
+   "sfx": [
+    {
+     "at": 1.4,
+     "type": "alarm",
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "text": "So two sensors near the floor shoot an invisible beam across. Break it, and the door goes back up.",
+   "caps": "So two *sensors | near the *floor | shoot an *invisible beam | *across. | *Break it, | and the *door | goes *back up.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "type": "sparkle",
+     "gain": 0.18
+    },
+    {
+     "at": 3.9,
+     "type": "tock",
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "text": "Federal rules have required that since nineteen ninety-three. And you've just built the American garage door.",
+   "caps": "*Federal rules | have *required that | since *1993. | And you've just *built | the *American | *garage door."
+  }
+ ]
+}
