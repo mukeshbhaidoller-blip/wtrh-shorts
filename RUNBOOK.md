@@ -266,3 +266,10 @@ Every nightly English Short gets a Hindi twin for "Sach Mein Aisa Hua" (UCQZQ_em
 - Both nightly runs: stage `D:\Ai Video Edit\_claude\analytics\latest.json` and run `python3 blender/analyze.py <staged latest.json>`. Use it to choose the topic: favour the kind of topic with the most views AND highest stayed-to-watch % (Dec 1: everyday things people walk past — rail ballast, roof, sink trap, sidewalk joints, tunnel machine; and planes). Avoid kinds that scored lowest. If stayed% < 50 on recent ones, make the first 2 seconds/hook stronger.
 - Hindi (Dec 1): avg watch only ~9 s of 35 s and black box 11% stayed → Hindi hooks must be very short and punchy in the first line; keep lines short.
 - Put 2-3 lines of what the data said in the nightly report.
+
+## 1j. English channel = USA audience first (owner, 2 Dec 2026)
+Data 1 Dec: last 28 days India 28.5% vs USA 27.5%; newest Shorts 64-82% India. Push it back to the US:
+- Topics: things Americans see every day in the US (school buses, fire hydrants, US highways/interstates, mailboxes, US houses/2x4s, Hoover Dam, NYC subway, US airports, pickup trucks...). Prefer US-specific over generic.
+- Script: American English, US units first (miles, feet, mph, °F, $, gallons), US places/examples by name; where natural the hook names America ("Every school bus in America…").
+- Titles/descriptions: US-flavoured wording; tags include "usa", "america", "american". No Hindi or India references on this channel, never link the Hindi channel here.
+- The Hindi twin stays on Sach Mein Aisa Hua only.
