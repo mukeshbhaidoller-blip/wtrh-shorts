@@ -52,3 +52,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-04 09:00 IST · HINDI · आपकी गली का फ़ायर हाइड्रेंट अंदर से खाली है! 🚒 · PENDING-PC 2026-12-04-0900-hi-hydrant (starts after the English job)
 - 2026-12-09 05:30 IST · Why Every School Bus in America Is Yellow 🚌 · _F-_dQlvJIc
 - 2026-12-04 15:30 IST · HINDI · अमेरिका की हर स्कूल बस पीली क्यों होती है? · MSTvJlrPS98
+- 2026-12-09 23:30 IST · Why American Mailboxes Have a Little Red Flag 📬 · y9AAP8ye1c0
+- 2026-12-05 09:00 IST · HINDI · अमेरिका के मेलबॉक्स पर लाल झंडा क्यों होता है? · vCD-o-zyxvM
