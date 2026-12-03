@@ -274,3 +274,28 @@ Data 1 Dec: last 28 days India 28.5% vs USA 27.5%; newest Shorts 64-82% India. P
 - Script: American English, US units first (miles, feet, mph, °F, $, gallons), US places/examples by name; where natural the hook names America ("Every school bus in America…").
 - Titles/descriptions: US-flavoured wording; tags include "usa", "america", "american". No Hindi or India references on this channel, never link the Hindi channel here.
 - The Hindi twin stays on Sach Mein Aisa Hua only.
+
+## 1k. NEW NIGHTLY STYLE = Tall Tale 3D (owner, 3 Dec 2026) — replaces the Blender render
+The owner loved the test "The Man Who Sold the Brooklyn Bridge" (2D cartoon people in a 3D world, one-word captions,
+moving camera, ~45 s). From now on BOTH nightly runs make their Short in this style IN THE CLOUD and the PC only uploads.
+Sections about Blender/PC rendering/stills no longer apply to new videos; slots, upload, Telegram, Hindi twin,
+analytics, US focus, question-after-half (not answered), no gaps and trim rules all still apply.
+1. Story: a TRUE, funny or clever American story (cons, loopholes, odd laws, inventions, famous mix-ups, US history),
+   fact-checked on 2+ sources, no gore/politics, not already in topics.md. 40-50 s, 14-18 lines, open on the most
+   surprising fact, "See, ..." rewind, punchline that flips the start. The comment question is its own line after the
+   halfway point and is shown as a dark question card (see talltale/example_bridge_shots.js S12); never answer it.
+2. Build with the anthropic-skills:faceless-shorts skill, style `tall-tale` (read its STYLE.md). `new_video.sh tall-tale <name>`,
+   write script.json + src/shots.js (use talltale/example_bridge_shots.js as the model: sets, Toon cast, stamps, cards).
+   Voice: `scripts/voice.py`, then `python3 talltale/words_from_lines.py <proj>` (Whisper can't download in the cloud).
+   In src/main.js add the NOCAP switch (const NOCAP = new URLSearchParams(location.search).has('nocap'); and
+   `if (!NOCAP) drawCaption(t);`). `capture.mjs check` → `cues` → `tools/mix.py .` → QA sheet (look at every frame,
+   fix collisions / people out of frame / cables in front of faces) → render:
+   `SOFTWARE_GL=1 QS='&res=0.6&aa=0&shadow=1024' FPS=24 node tools/capture.mjs video renders/en.mp4` (~10 min)
+   and the same with `&nocap=1` → renders/nocap.mp4 (for the Hindi twin).
+3. Hindi twin: translate each line (Devanagari), fit each with Kokoro hm_omega into its English slot (talltale/hindi_tts_example.py),
+   copy the project's data/ + tools/ + script.json to a sibling folder, `talltale/hindi_narration.py`, run tools/mix.py there,
+   mux nocap.mp4 + that mix.wav.
+4. Files to the PC (device_commit_files max 25 MB each): encode each final with
+   `ffmpeg -c:v libx264 -crf 24 -maxrate 4M -bufsize 8M -preset veryfast -c:a aac -b:a 160k -movflags +faststart` (must be < 24 MB)
+   as `final.mp4` and also as `share.mp4` in the job folder. job.bat = only the QA + upload lines (no Blender, no mux).
+   English job gets ready.txt; its job.bat's LAST line writes ready.txt into the Hindi job folder (one Chrome at a time).

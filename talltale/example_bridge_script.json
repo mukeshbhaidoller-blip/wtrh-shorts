@@ -1,0 +1,70 @@
+{
+ "title": "The Man Who Sold the Brooklyn Bridge",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.18,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'George C. Parker' (con man best known for repeatedly 'selling' the Brooklyn Bridge; police removed victims trying to erect toll booths; sentenced Dec 17, 1928 to a mandatory life term at Sing Sing)",
+  "IrishCentral / Upworthy (approached immigrants; proposed toll booths; police arrived as victims built them; said to have sold it twice a week for years)",
+  "Boro Park 24 (Parker had offices set up near the bridge)",
+  "Brownstoner, 'If You Believe That, I Have a Bridge to Sell You' (the saying and the Brooklyn Bridge con men)"
+ ],
+ "lines": [
+  {
+   "text": "In New York, a man sold the Brooklyn Bridge."
+  },
+  {
+   "text": "Not once, but over and over again."
+  },
+  {
+   "text": "And here's the thing: he didn't own it."
+  },
+  {
+   "text": "See, George Parker would find newcomers, fresh off the boat,"
+  },
+  {
+   "text": "and whisper a little secret:"
+  },
+  {
+   "text": "I own that bridge, and I'm selling it cheap."
+  },
+  {
+   "text": "Just think of the tolls! Everybody who crosses pays you."
+  },
+  {
+   "text": "He even ran an office right by the bridge."
+  },
+  {
+   "text": "So they handed him their cash,"
+  },
+  {
+   "text": "and marched out to build their very own toll booth."
+  },
+  {
+   "text": "Then the police showed up."
+  },
+  {
+   "text": "Quick question: would you have fallen for it? Comment below!"
+  },
+  {
+   "text": "Legend says Parker sold it twice a week, for years."
+  },
+  {
+   "text": "In 1928, the law finally caught up,",
+   "caps": "In 1928, | the law | finally | caught up,"
+  },
+  {
+   "text": "and he got life in Sing Sing prison."
+  },
+  {
+   "text": "Ever heard someone say, I've got a bridge to sell you?"
+  },
+  {
+   "text": "Now you know who to thank.",
+   "gap": 0.3
+  }
+ ]
+}
