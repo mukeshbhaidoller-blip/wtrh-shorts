@@ -1,0 +1,70 @@
+{
+ "title": "Two Fake Giants Fought, and the Fake Fake Won",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.3,
+ "outro": 1.0,
+ "gap": 0.16,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'Cardiff Giant' (10-ft gypsum 'petrified man' found Oct 16, 1869 by workers digging a well on William 'Stub' Newell's farm in Cardiff, New York; made for cigar maker / tobacconist George Hull and buried in Nov 1868; Newell charged 50 cents; P.T. Barnum offered $50,000 to lease it, was refused, and showed a plaster copy in New York calling the original a fake; David Hannum's 'There's a sucker born every minute' (often misattributed to Barnum); the judge told Hannum to bring his giant to swear to its own genuineness; Barnum's copy drew bigger crowds; original now at the Farmers' Museum, Cooperstown, Barnum's copy at Marvin's Marvelous Mechanical Museum, Michigan)",
+  "History.com, 'The Cardiff Giant Fools the Nation' (Evan Andrews)",
+  "Smithsonian Magazine, 'The Cardiff Giant Was Just a Big Hoax'",
+  "CNY History / Atlas Obscura 'The Cardiff Giant in Cooperstown' / Library of Congress Law blog 'The Hoax Is on You' / RoadsideAmerica (Barnum copy at Marvin's)"
+ ],
+ "lines": [
+  {
+   "text": "In eighteen sixty-nine, two fake giants went to war in New York.",
+   "caps": "In 1869, | two | fake | giants | went | to war | in New | York."
+  },
+  {
+   "text": "And the fake of the fake won."
+  },
+  {
+   "text": "See, men digging a well in Cardiff, New York,"
+  },
+  {
+   "text": "hit a giant stone man, ten feet tall.",
+   "caps": "hit | a giant | stone | man, | 10 feet | tall."
+  },
+  {
+   "text": "So the farmer charged fifty cents a peek.",
+   "caps": "So the | farmer | charged | 50 cents | a peek."
+  },
+  {
+   "text": "Thing is, it was a prank."
+  },
+  {
+   "text": "A cigar maker named George Hull had it carved from gypsum,"
+  },
+  {
+   "text": "and buried it a year before."
+  },
+  {
+   "text": "Then showman P.T. Barnum offered fifty thousand dollars to rent it.",
+   "caps": "Then | showman | P.T. | Barnum | offered | $50,000 | to | rent it."
+  },
+  {
+   "text": "They said no, so Barnum built his own copy."
+  },
+  {
+   "text": "Quick question: which giant would you pay to see? Comment below!"
+  },
+  {
+   "text": "Barnum told New York his was the real one."
+  },
+  {
+   "text": "The owners sued, and the judge said, bring your giant in to swear he's real."
+  },
+  {
+   "text": "Barnum's fake drew even bigger crowds."
+  },
+  {
+   "text": "One owner grumbled, there's a sucker born every minute."
+  },
+  {
+   "text": "And today, you can still pay to see both.",
+   "gap": 0.3
+  }
+ ]
+}
