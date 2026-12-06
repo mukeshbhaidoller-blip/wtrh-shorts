@@ -81,3 +81,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-11 15:30 IST · HINDI · दो नकली दानवों की जंग, नकल की नकल जीत गई! 🗿 · PENDING-PC 2026-12-11-1530-hi-cardiff-giant (same branch; starts after the English job)
 - 2026-12-16 05:30 IST · This Diver Came Up Too Fast (owner's cartoon) · FJOwc6LI9wY
 - 2026-12-12 09:00 IST · HINDI · Diver bubbles (owner's cartoon) · EfTp9ppBAGQ
+- 2026-12-16 23:30 IST · Why a Bee Sting Can Close Your Throat 🐝 (owner's cartoon) · evpG1yEG1vo
+- 2026-12-12 15:30 IST · HINDI · Bee sting (owner's cartoon) · t-Hi4jxW_Vk
