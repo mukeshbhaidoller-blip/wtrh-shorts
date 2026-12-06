@@ -1,0 +1,68 @@
+{
+ "title": "He Flew to California... and Landed in Ireland",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.3,
+ "outro": 0.5,
+ "gap": 0.16,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'Douglas Corrigan' (July 17, 1938: took off from Floyd Bennett Field, Brooklyn, with a flight plan to Long Beach, California; landed at Baldonnel Aerodrome, Dublin, after 28 hours 13 minutes; rebuilt a used 1929 Curtiss Robin; earlier requests for a nonstop transatlantic flight were denied because the plane was judged unsound; claimed a navigation error with his compass; gasoline leak, punched a hole in the cockpit floor with a screwdriver to drain it; certificate suspended 14 days, ending the day he arrived back in New York by ship; Broadway ticker-tape parade; never admitted it was on purpose)",
+  "National Park Service, Gateway NRA, 'Douglas \"Wrong Way\" Corrigan' (Floyd Bennett Field departure, flight plan to California, landing in Ireland)",
+  "History.com, 'Wrong Way Corrigan crosses the Atlantic' (July 17-18, 1938; compass excuse; 'Wrong Way' nickname)",
+  "HistoryNet, 'The True Story of Wrong-Way Corrigan's Atlantic Adventure'; AOPA, 'Wrong Way Douglas Corrigan' (2021)"
+ ],
+ "lines": [
+  {
+   "text": "In 1938, a pilot left New York for California.",
+   "caps": "In 1938, | a pilot | left | New York | for | California."
+  },
+  {
+   "text": "Twenty-eight hours later, he landed in Ireland.",
+   "caps": "28 hours | later, | he landed | in Ireland."
+  },
+  {
+   "text": "His excuse? He read his compass backwards."
+  },
+  {
+   "text": "See, Douglas Corrigan rebuilt a beat-up old plane himself,"
+  },
+  {
+   "text": "but officials said it was too risky for the ocean."
+  },
+  {
+   "text": "So he filed a plan to fly home to California,"
+  },
+  {
+   "text": "took off at dawn, and vanished into the fog."
+  },
+  {
+   "text": "Hours later, gas was leaking onto his feet,"
+  },
+  {
+   "text": "so he stabbed a hole in the floor with a screwdriver!"
+  },
+  {
+   "text": "Quick question: was it really a mistake? Comment below!"
+  },
+  {
+   "text": "In Dublin, he climbed out and asked: where am I?"
+  },
+  {
+   "text": "Officials suspended his license for fourteen days,",
+   "caps": "Officials | suspended | his license | for 14 days,"
+  },
+  {
+   "text": "which ran out the day his boat got him home."
+  },
+  {
+   "text": "Then New York threw him a ticker-tape parade!"
+  },
+  {
+   "text": "To the end, he swore it was an accident."
+  },
+  {
+   "text": "That's how he became Wrong Way Corrigan."
+  }
+ ]
+}

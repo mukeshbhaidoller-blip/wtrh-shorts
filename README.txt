@@ -1,0 +1,1 @@
+Wrong Way Corrigan (EN 15 Dec 05:30 IST, HI 11 Dec 09:00 IST). share.mp4 = copy of final.mp4. Copy each folder to D:\Ai Video Edit\jobs\ (add share.mp4 = final.mp4), then put ready.txt in the English folder only.
