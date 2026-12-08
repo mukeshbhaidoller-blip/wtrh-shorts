@@ -85,3 +85,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-12 15:30 IST · HINDI · Bee sting (owner's cartoon) · t-Hi4jxW_Vk
 - 2026-12-17 05:30 IST · Why Slushies Give You Brain Freeze 🧊🧠 (owner's cartoon) · r2grv1E2RNI
 - 2026-12-13 09:00 IST · HINDI · Brain freeze (owner's cartoon) · kdP69uv0b-o
+- 2026-12-17 23:30 IST · Why Your Fingers Wrinkle in Water 🖐️💧 (owner's cartoon) · hEiqytzjKcw
+- 2026-12-13 15:30 IST · HINDI · Wrinkly fingers (owner's cartoon) · WGfzkttobaA
