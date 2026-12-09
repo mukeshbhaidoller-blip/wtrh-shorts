@@ -87,3 +87,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-13 09:00 IST · HINDI · Brain freeze (owner's cartoon) · kdP69uv0b-o
 - 2026-12-17 23:30 IST · Why Your Fingers Wrinkle in Water 🖐️💧 (owner's cartoon) · hEiqytzjKcw
 - 2026-12-13 15:30 IST · HINDI · Wrinkly fingers (owner's cartoon) · WGfzkttobaA
+- 2026-12-18 05:30 IST · Why Onions Make You Cry 🧅😭 (owner's cartoon) · CjjY8i3VeUc
+- 2026-12-14 09:00 IST · HINDI · Onion tears (owner's cartoon) · jW0TAz09B2I
