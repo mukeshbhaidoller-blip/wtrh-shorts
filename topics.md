@@ -95,3 +95,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-15 09:00 IST · HINDI · Goosebumps (owner's cartoon) · -O53bIk4R4k
 - 2026-12-19 23:30 IST · Why Your Stomach Growls 🍔🥁 (owner's cartoon) · Re6C61RA-mY
 - 2026-12-15 15:30 IST · HINDI · Stomach growl (owner's cartoon) · MCLejebIfgc
+- 2026-12-20 05:30 IST · Why Your Ears Pop on Planes ✈️👂 (owner's cartoon) · cnjNgzp28ww
+- 2026-12-16 09:00 IST · HINDI · Airplane ears (owner's cartoon) · A7toRyTgZG8
