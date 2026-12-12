@@ -97,3 +97,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-15 15:30 IST · HINDI · Stomach growl (owner's cartoon) · MCLejebIfgc
 - 2026-12-20 05:30 IST · Why Your Ears Pop on Planes ✈️👂 (owner's cartoon) · cnjNgzp28ww
 - 2026-12-16 09:00 IST · HINDI · Airplane ears (owner's cartoon) · A7toRyTgZG8
+- 2026-12-20 23:30 IST · Why Cats Always Land on Their Feet 🐱 (owner's cartoon) · dZxi3B82Qhk
+- 2026-12-16 15:30 IST · HINDI · Cat landing (owner's cartoon) · Fz4HngV9asg
