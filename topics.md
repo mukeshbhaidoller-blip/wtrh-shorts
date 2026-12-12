@@ -91,3 +91,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-14 09:00 IST · HINDI · Onion tears (owner's cartoon) · jW0TAz09B2I
 - 2026-12-18 23:30 IST · Why You Get Hiccups 😮💨 (owner's cartoon) · R2YL8nntKKQ
 - 2026-12-14 15:30 IST · HINDI · Hiccups (owner's cartoon) · LkKHo_CvGWU
+- 2026-12-19 05:30 IST · Why You Get Goosebumps 🥶 (owner's cartoon) · CIRZ_KIzmlk
+- 2026-12-15 09:00 IST · HINDI · Goosebumps (owner's cartoon) · -O53bIk4R4k
