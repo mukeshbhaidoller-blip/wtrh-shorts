@@ -99,3 +99,13 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-16 09:00 IST · HINDI · Airplane ears (owner's cartoon) · A7toRyTgZG8
 - 2026-12-20 23:30 IST · Why Cats Always Land on Their Feet 🐱 (owner's cartoon) · dZxi3B82Qhk
 - 2026-12-16 15:30 IST · HINDI · Cat landing (owner's cartoon) · Fz4HngV9asg
+- 2026-12-20 23:30 IST · A Cat Can Fall Upside Down… and Still Land on Its Feet 🐱 (owner's cartoon, v2) · NdNM_FOFEXw
+- 2026-12-16 15:30 IST · HINDI · Cat landing v2 (owner's cartoon) · jd3RPWyb_pE
+- 2026-12-21 05:30 IST · Why Your Leg Falls Asleep (Pins and Needles) 🦵⚡ (owner's cartoon) · Bkj3wqCOQMc
+- 2026-12-17 09:00 IST · HINDI · Numb leg (owner's cartoon) · WWEAt86OfBY
+- 2026-12-21 23:30 IST · Why Pools Turn Your Eyes Red… It's Not the Chlorine! 🏊😳 (owner's cartoon) · S2iyrZOm-24
+- 2026-12-17 15:30 IST · HINDI · Pool eyes (owner's cartoon) · -XbxzhM2tj8
+- 2026-12-22 05:30 IST · Why Doorknobs Shock You in Winter ⚡🚪 (owner's cartoon) · iy5z3DBLh0c
+- 2026-12-18 09:00 IST · HINDI · Static zap (owner's cartoon) · 1PXmcarLzVU
+- 2026-12-22 23:30 IST · Vets Fixed a Turtle's Cracked Shell With Wire 🐢😳 (owner's cartoon) · bR3hIN578SU
+- 2026-12-18 15:30 IST · HINDI · Turtle shell (owner's cartoon) · IFTdt8b_Qog
