@@ -109,3 +109,5 @@ Format: `- <publish slot, New York time> · <title> · <link> · <topic> · <mai
 - 2026-12-18 09:00 IST · HINDI · Static zap (owner's cartoon) · 1PXmcarLzVU
 - 2026-12-22 23:30 IST · Vets Fixed a Turtle's Cracked Shell With Wire 🐢😳 (owner's cartoon) · bR3hIN578SU
 - 2026-12-18 15:30 IST · HINDI · Turtle shell (owner's cartoon) · IFTdt8b_Qog
+- 2026-12-23 05:30 IST · This Toucan Lost Half Its Beak… So Vets 3D-Printed a New One 🦜😳 (owner's cartoon) · KkA_XltbYNA
+- 2026-12-19 09:00 IST · HINDI · Toucan beak (owner's cartoon) · EONIdvD1WBc
